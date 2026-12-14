@@ -4,13 +4,15 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/balamurugan-ravichandran-26361ba8"><img src="https://img.shields.io/badge/LinkedIn-Balamurugan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:baladede@gmail.com"><img src="https://img.shields.io/badge/Email-baladede%40gmail.com-ff2e97?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/baladante94/frappe-pilot"><img src="https://img.shields.io/badge/Featured-Frappe%20Pilot-14b8a6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Frappe Pilot"></a>
+  <a href="https://madebydante.app"><img src="https://img.shields.io/badge/Apps-madebydante.app-f2b64c?style=for-the-badge&logo=apple&logoColor=white" alt="madebydante.app"></a>
+  <a href="mailto:support@madebydante.app"><img src="https://img.shields.io/badge/Email-support%40madebydante.app-ff2e97?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 Hi, I'm **Balamurugan (Bala)**, a Senior ERPNext Consultant from India.
 
 For 4+ years I've been building custom **Frappe / ERPNext** apps on **v15 and v16** for healthcare, manufacturing, dairy, steel, apparel, construction, retail and restaurants. I work across the whole project: requirement mapping, workflow design, custom apps, integrations and go-live.
+
+On the side I build small, free apps for the Mac and for Frappe desks. They all live at **[madebydante.app](https://madebydante.app)**.
 
 ## 🧩 What I do
 
@@ -21,19 +23,29 @@ For 4+ years I've been building custom **Frappe / ERPNext** apps on **v15 and v1
 | Master data setup and bulk migration | Script reports, print formats, dashboards |
 | User training and go-live support | REST integrations, India Compliance, payments |
 
-## 🧭 Featured: Frappe Pilot
+## 🧭 Featured: DeskEasy
 
-<a href="https://github.com/baladante94/frappe-pilot"><img src="assets/frappe-pilot.gif" width="100%" alt="Frappe Pilot showreel"></a>
+<a href="https://github.com/baladante94/deskeasy"><img src="https://raw.githubusercontent.com/baladante94/deskeasy/main/screenshots/magic-filler-demo.gif" width="100%" alt="DeskEasy AI Magic Filler filling an ERPNext form in one shortcut"></a>
 
-A free, open-source browser toolkit for Frappe and ERPNext developers and consultants. Works on **Frappe v15 and v16**, in Chrome, Edge and Brave.
+A free, open-source browser toolkit for Frappe and ERPNext developers and consultants. Works on **Frappe v15 and v16**, in Chrome, Edge and Brave. Formerly Frappe Pilot.
 
+- 👁️ **Glance**: Alt+click any link to preview and edit that record in place
 - 🩻 **X-Ray**: fieldname, type and options on every field, with custom fields highlighted
-- ⚙️ **Quick Customize**: click a field and land on it in Customize Form
 - 🪄 **AI Magic Filler**: fill any form with realistic test data in one shortcut
-- 📦 **Data Teleport**: move records between sites, and choose what happens to ones that already exist
-- 📋 Field Clipboard, 🔗 Link Peek, 🔐 Perm Inspector, 👻 Reveal Hidden, 📐 Schema Export
+- 📦 **Data Teleport**: move records between sites, linked records included
+- ⚙️ Quick Customize, 🔗 Link Peek, 🔐 Perm Inspector, 📋 Field Clipboard, 📐 Schema Export
 
-**[View the repo →](https://github.com/baladante94/frappe-pilot)**
+**[Add to Chrome](https://chromewebstore.google.com/detail/bnibgaanaemplgmnlgimehepncpbpcdi) · [Watch the 2 min demo](https://youtu.be/fqtlQOIfLTk) · [View the repo](https://github.com/baladante94/deskeasy)**
+
+## 🍎 Apps for Mac
+
+| | App | What it does | |
+| :---: | :--- | :--- | :--- |
+| <img src="assets/icon-othigai.png" width="56" alt=""> | [**Othigai**](https://github.com/baladante94/othigai) | A teleprompter that sits under your camera. Scrolls only while you speak, hidden from screen sharing, live on-device call captions. Tamil for rehearsal. | [Download](https://madebydante.app/download/othigai/) |
+| <img src="assets/icon-pulsewave.png" width="56" alt=""> | [**Pulsewave**](https://github.com/baladante94/pulsewave) | A music visualizer for your whole Mac: twelve looks, synced lyrics, and a border that dances around your screen. | [Download](https://madebydante.app/download/pulsewave/) |
+| <img src="assets/icon-kaasu.png" width="56" alt=""> | **Kaasu** | A money tracker for Mac and Android that shows what's safe to spend this month. Tamil for money. | In private testing |
+
+All free, no accounts and no tracking. Downloads, install steps and release notes are on **[madebydante.app](https://madebydante.app)**.
 
 ## 🏭 Client work
 
@@ -53,7 +65,10 @@ Most of my work lives in private client repositories. A snapshot of what I've bu
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
-| [**Frappe Pilot**](https://github.com/baladante94/frappe-pilot) | Browser toolkit for Frappe and ERPNext developers | JavaScript |
+| [**DeskEasy**](https://github.com/baladante94/deskeasy) | Browser toolkit for Frappe and ERPNext developers | JavaScript |
+| [**Othigai**](https://github.com/baladante94/othigai) | Teleprompter for macOS with voice scrolling and call captions | Swift |
+| [**Pulsewave**](https://github.com/baladante94/pulsewave) | Real-time music visualizer for macOS | Swift, Metal |
+| [**Dante TV**](https://github.com/baladante94/dante_tv) | tvOS-style home screen and debloat tools for Android and Google TV (fork of cleanyourtv) | Java |
 | [**BookMyRoom**](https://github.com/baladante94/bookmyroom) | Hotel booking app: rooms, rate plans, meal plans, reservations and invoicing | Frappe v16 |
 | [**MacDroidControl**](https://github.com/baladante94/macdroidcontrol) | Native macOS app to mirror, record and control Android devices | Swift |
 | [**Ez_SuperMarket**](https://github.com/baladante94/Ez_SuperMarket) | Supermarket purchase and sales workflows on ERPNext | Frappe |
@@ -68,7 +83,7 @@ Most of my work lives in private client repositories. A snapshot of what I've bu
   <img src="https://img.shields.io/badge/Frappe-Healthcare-14b8a6?style=flat-square" alt="Frappe Healthcare">
 </p>
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,vue,mysql,redis,nginx,linux,git,github,swift&theme=dark" alt="Python, JavaScript, Vue, MariaDB/MySQL, Redis, Nginx, Linux, Git, GitHub, Swift">
+  <img src="https://skillicons.dev/icons?i=python,js,vue,mysql,redis,nginx,linux,git,github,swift,kotlin&theme=dark" alt="Python, JavaScript, Vue, MariaDB/MySQL, Redis, Nginx, Linux, Git, GitHub, Swift, Kotlin">
 </p>
 
 ## 🤝 How I work
@@ -78,6 +93,10 @@ Most of my work lives in private client repositories. A snapshot of what I've bu
 - Document every change, so the client and the next developer can follow it.
 - Use AI in my development workflow, with my own Frappe-specific skills and project memory, to deliver faster and more consistently.
 
+## ☕ Support
+
+Everything above is free. If one of these apps saves you time, you can chip in by UPI from India or by card and PayPal from anywhere: **[madebydante.app/#support](https://madebydante.app/#support)**.
+
 ---
 
-<p align="center"><sub>Reach me on <a href="https://www.linkedin.com/in/balamurugan-ravichandran-26361ba8">LinkedIn</a> or at <a href="mailto:baladede@gmail.com">baladede@gmail.com</a></sub></p>
+<p align="center"><sub>Reach me on <a href="https://www.linkedin.com/in/balamurugan-ravichandran-26361ba8">LinkedIn</a> or at <a href="mailto:support@madebydante.app">support@madebydante.app</a></sub></p>
