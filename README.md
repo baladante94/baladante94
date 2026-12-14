@@ -44,6 +44,7 @@ A free, open-source browser toolkit for Frappe and ERPNext developers and consul
 | <img src="assets/icon-othigai.png" width="56" alt=""> | [**Othigai**](https://github.com/baladante94/othigai) | A teleprompter that sits under your camera. Scrolls only while you speak, hidden from screen sharing, live on-device call captions. Tamil for rehearsal. | [Download](https://madebydante.app/download/othigai/) |
 | <img src="assets/icon-pulsewave.png" width="56" alt=""> | [**Pulsewave**](https://github.com/baladante94/pulsewave) | A music visualizer for your whole Mac: twelve looks, synced lyrics, and a border that dances around your screen. | [Download](https://madebydante.app/download/pulsewave/) |
 | <img src="assets/icon-kaasu.png" width="56" alt=""> | **Kaasu** | A money tracker for Mac and Android that shows what's safe to spend this month. Tamil for money. | In private testing |
+| <img src="assets/icon-drishti.png" width="56" alt=""> | **Drishti** | A research cockpit for Indian stocks: scans NSE, ranks setups and charts them, with a paper portfolio. Tamil for sight. **For education only, not buy or sell recommendations.** | In private testing |
 
 All free, no accounts and no tracking. Downloads, install steps and release notes are on **[madebydante.app](https://madebydante.app)**.
 
