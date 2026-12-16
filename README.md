@@ -51,9 +51,9 @@ All free, no accounts and no tracking. Downloads, install steps and release note
 ## 🚀 Latest releases
 
 <!-- RELEASES:START -->
+- **[DeskEasy 1.0.7](https://github.com/baladante94/deskeasy/releases/tag/v1.0.7)** · 16 Dec 2026
 - **[Othigai 1.6](https://github.com/baladante94/othigai/releases/tag/v1.6)** · 13 Dec 2026
 - **[Pulsewave 1.4.0](https://github.com/baladante94/pulsewave/releases/tag/v1.4.0)** · 5 Dec 2026
-- **[DeskEasy 1.0.5](https://github.com/baladante94/deskeasy/releases/tag/v1.0.5)** · 4 Dec 2026
 - **[Dante TV 1.2.0](https://github.com/baladante94/dante_tv/releases/tag/v1.2.0)** · 22 Oct 2026
 <!-- RELEASES:END -->
 
