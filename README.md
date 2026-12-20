@@ -37,16 +37,17 @@ A free, open-source browser toolkit for Frappe and ERPNext developers and consul
 
 **[Add to Chrome](https://chromewebstore.google.com/detail/bnibgaanaemplgmnlgimehepncpbpcdi) · [Watch the 2 min demo](https://youtu.be/fqtlQOIfLTk) · [View the repo](https://github.com/baladante94/deskeasy)**
 
-## 🍎 Apps for Mac
+## 📱 Apps for Mac and Android
 
 | | App | What it does | |
 | :---: | :--- | :--- | :--- |
 | <img src="assets/icon-othigai.png" width="56" alt=""> | [**Othigai**](https://github.com/baladante94/othigai) | A teleprompter that sits under your camera. Scrolls only while you speak, hidden from screen sharing, live on-device call captions. Tamil for rehearsal. | [Download](https://madebydante.app/download/othigai/) |
 | <img src="assets/icon-pulsewave.png" width="56" alt=""> | [**Pulsewave**](https://github.com/baladante94/pulsewave) | A music visualizer for your whole Mac: twelve looks, synced lyrics, and a border that dances around your screen. | [Download](https://madebydante.app/download/pulsewave/) |
 | <img src="assets/icon-kaasu.png" width="56" alt=""> | **Kaasu** | A money tracker for Mac and Android that shows what's safe to spend this month. Tamil for money. | In private testing |
+| <img src="assets/icon-peekawall.png" width="56" alt=""> | **Peekawall** | A live wallpaper for Android that puts the clock behind the subject of the picture, with tilt depth and scenes made from your own photos. Free to use, with an optional Pro upgrade. | In private testing |
 | <img src="assets/icon-drishti.png" width="56" alt=""> | **Drishti** | A research cockpit for Indian stocks: scans NSE, ranks setups and charts them, with a paper portfolio. Sanskrit for sight. **For education only, not buy or sell recommendations.** | In private testing |
 
-All free, no accounts and no tracking. Downloads, install steps and release notes are on **[madebydante.app](https://madebydante.app)**.
+Every download is free, with no accounts and no tracking. Downloads, install steps and release notes are on **[madebydante.app](https://madebydante.app)**.
 
 ## 🚀 Latest releases
 
